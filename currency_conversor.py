@@ -57,6 +57,7 @@ if chosen_currency == 3:
         response = pesos_mexicanos / 0.014
 
 if conversion >= 4:
-    print("That's not a valid option...")
+    print("Eso no es una opcion valida...")
     sys.exit()
+
 print(f"The total is:\n{response}")
